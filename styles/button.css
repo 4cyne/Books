@@ -1,0 +1,19 @@
+.card-button {
+  background-color: #3278ff;
+  width: 141px;
+  height: 34px;
+  border-radius: 7px;
+  border: none;
+
+  a {
+    color: #ffff;
+    font-size: 20px;
+    text-decoration: none;
+  }
+}
+
+.card-button:hover {
+  background-color: #f88a71;
+
+  transition: background-color 0.3s;
+}

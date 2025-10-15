@@ -1,0 +1,28 @@
+@import url('./styles//reset//reset-style.css');
+@import url('./styles/header.css');
+@import url('./styles/card.css');
+@import url('./styles/button.css');
+
+body {
+  box-sizing: border-box;
+  height: 100vh;
+
+  .row {
+    position: absolute;
+    top: calc(50vh - 245px);
+    left: calc(50vw - 699px);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 26px;
+    padding: 10px;
+
+    @media screen and (max-width: 700px) {
+      position: initial;
+      align-items: center;
+      flex-direction: column;
+    }
+  }
+}
